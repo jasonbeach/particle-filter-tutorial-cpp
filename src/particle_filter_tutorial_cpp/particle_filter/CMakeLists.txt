@@ -1,0 +1,13 @@
+target_sources(${PROJECT_NAME}
+  PRIVATE
+    particle_filter.adaptive_kld.cpp
+    particle_filter.adaptive_sl.cpp
+    particle_filter.auxiliary.cpp
+    particle_filter.base.cpp
+    particle_filter.kalman.cpp
+    particle_filter.max_weight_resampling.cpp
+    particle_filter.nepr.cpp
+    particle_filter.range_only.cpp
+    particle_filter.sir.cpp
+    particle_filter.types.cpp
+)
